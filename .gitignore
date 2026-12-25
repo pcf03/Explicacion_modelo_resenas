@@ -1,0 +1,5 @@
+# el dataset es demasiado grande para GitHub
+datasets/Hotel_Reviews.csv
+# archivos que Python genera solo
+__pycache__/
+*.pyc
