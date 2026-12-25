@@ -18,8 +18,8 @@ os.makedirs("resultados", exist_ok=True)
 # %%
 # 1) CARGA DE DATOS
 # cargamos las columnas que nos interesan
-# deshechamos las columnas Average_score porque tiene parte de la respuesta,
-# no queremos que nuestro programa "haga trampas", también deshechamos lat/lng
+# desechamos las columnas Average_Score porque tiene parte de la respuesta,
+# no queremos que nuestro programa "haga trampas", también desechamos lat/lng
 # porque muchas filas están vacias
 
 COLUMNAS = ["Review_Total_Negative_Word_Counts",
