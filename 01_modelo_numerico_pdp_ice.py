@@ -18,7 +18,7 @@ os.makedirs("resultados", exist_ok=True)
 # %%
 # 1) CARGA DE DATOS
 # cargamos las columnas que nos interesan
-# desechamos las columnas Average_Score porque tiene parte de la respuesta,
+# desechamos la columna Average_Score porque tiene parte de la respuesta,
 # no queremos que nuestro programa "haga trampas", también desechamos lat/lng
 # porque muchas filas están vacias
 
@@ -66,10 +66,10 @@ X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.25, random
 
 # %%
 # 4) MODELO BASE Y MODELO DE BOOSTING
-# modelo base -> no aprende, calcula la media de las notas de entrenamiento y precdice siempre eso
+# modelo base -> no aprende, calcula la media de las notas de entrenamiento y predice siempre eso
 base = DummyRegressor(strategy="mean").fit(X_train, y_train)
 # modelo real -> muchos arboles pequeños donde cada uno corrige lo que esta mal del anterior, aqui es donde aprende
-modelo = GradientBoostingRegressor(random_state=SEED).fit(X_train, y_train)  # el modelo real
+modelo = GradientBoostingRegressor(random_state=SEED).fit(X_train, y_train)
 
 # evalua un modelo (para no repetir el codigo en todos los modelos)
 def evaluar(nombre, m):
